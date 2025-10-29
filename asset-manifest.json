@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/open-pixel-art/static/css/main.77a01db6.css",
+    "main.js": "/open-pixel-art/static/js/main.be7385dd.js",
+    "static/js/453.7bc7561b.chunk.js": "/open-pixel-art/static/js/453.7bc7561b.chunk.js",
+    "static/media/Content@3x.png": "/open-pixel-art/static/media/Content@3x.83966e92cd44bb3567e0.png",
+    "static/media/Content6@3x.png": "/open-pixel-art/static/media/Content6@3x.168a125e28c154364c8c.png",
+    "static/media/Content3@3x.png": "/open-pixel-art/static/media/Content3@3x.42a48038417acbbce5a6.png",
+    "static/media/Content1@3x.png": "/open-pixel-art/static/media/Content1@3x.8e552f19656a85204da0.png",
+    "static/media/Content4@3x.png": "/open-pixel-art/static/media/Content4@3x.75a3cf95de7fe7a0553a.png",
+    "static/media/Content5@3x.png": "/open-pixel-art/static/media/Content5@3x.da3d9c38c68dd2e2d217.png",
+    "static/media/Content2@3x.png": "/open-pixel-art/static/media/Content2@3x.3ceb3d762fd2a89cb0f9.png",
+    "index.html": "/open-pixel-art/index.html",
+    "main.77a01db6.css.map": "/open-pixel-art/static/css/main.77a01db6.css.map",
+    "main.be7385dd.js.map": "/open-pixel-art/static/js/main.be7385dd.js.map",
+    "453.7bc7561b.chunk.js.map": "/open-pixel-art/static/js/453.7bc7561b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.77a01db6.css",
+    "static/js/main.be7385dd.js"
+  ]
+}
